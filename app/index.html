@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hearth & Ledger — a warm, homey household budget planner. Track income and spending, watch budgets, save toward goals. All data stays in your browser.">
+<title>Hearth &amp; Ledger — Household Budget Planner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/"><span class="brand-mark">&#8962;</span> Hearth &amp; Ledger</a>
+    <nav class="nav">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/budgets" data-nav="budgets">Budgets</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+      <a href="#/insights" data-nav="insights">Insights</a>
+    </nav>
+    <label class="month-pick">Month
+      <select id="monthSelect">
+        <option value="2026-11">November 2026</option>
+        <option value="2026-10">October 2026</option>
+      </select>
+    </label>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="wrap foot">
+  <p>Hearth &amp; Ledger — a household budget planner for the Rivera family. All data stays in this browser (localStorage). <button id="resetData" class="linklike" type="button">Reset demo data</button></p>
+</footer>
+<div id="modalRoot"></div>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
